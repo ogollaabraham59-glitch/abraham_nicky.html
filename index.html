@@ -1,0 +1,323 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUR STORY</title>
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <style>
+        /* Navbar */
+        .navbar-brand {
+            font-size: 1.7rem;
+            font-weight: bold;
+        }
+
+        /* Carousel */
+        .carousel-item img {
+            height: 80vh;
+            object-fit: cover;
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        /* Story Cards */
+        .story-card {
+            transition: all 0.4s ease;
+        }
+
+        .story-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .story-card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        footer {
+            margin-top: 50px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+        <div class="container">
+
+            <a href="index.html" class="navbar-brand">
+                OUR STORY
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarcollapse">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarcollapse">
+
+                <div class="navbar-nav">
+
+                    <a href="index.html" class="nav-link active">
+                        Home
+                    </a>
+
+                    <a href="about.html" class="nav-link">
+                        About Us
+                    </a>
+
+                    <a href="contact.html" class="nav-link">
+                        Contact Us
+                    </a>
+
+                    <a href="before-we-met.html" class="nav-link">
+                        Before We Met
+                    </a>
+
+                    <a href="after-intro.html" class="nav-link">
+                        After The Intro
+                    </a>
+
+                    <a href="our-journey.html" class="nav-link">
+                        Our Journey
+                    </a>
+
+                    <a href="full-story.html" class="nav-link">
+                        Full Story
+                    </a>
+
+                </div>
+
+                <div class="navbar-nav ms-auto">
+
+                    <a href="#" class="nav-link">
+                        Sign Up
+                    </a>
+
+                    <a href="#" class="nav-link">
+                        Sign In
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Carousel -->
+    <div id="mycarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+
+            <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="0" class="active"></button>
+
+            <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="1"></button>
+
+            <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="2"></button>
+
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+
+                <img src="images/audi 2.jpg" class="d-block w-100" alt="Before We Met">
+
+                <div class="carousel-caption">
+
+                    <h2>Before We Met</h2>
+
+                    <p>
+                        Every story starts somewhere.
+                    </p>
+
+                    <a href="before-we-met.html" class="btn btn-primary">
+                        Read Story
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+
+                <img src="images/audi.jpg" class="d-block w-100" alt="After Intro">
+
+                <div class="carousel-caption">
+
+                    <h2>After The Intro</h2>
+
+                    <p>
+                        The beginning of a beautiful journey.
+                    </p>
+
+                    <a href="after-intro.html" class="btn btn-success">
+                        Read Story
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+
+                <img src="images/bmw (2).jpg" class="d-block w-100" alt="Our Journey">
+
+                <div class="carousel-caption">
+
+                    <h2>Our Journey</h2>
+
+                    <p>
+                        Creating unforgettable memories.
+                    </p>
+
+                    <a href="our-journey.html" class="btn btn-danger">
+                        Read Story
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#mycarousel" data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#mycarousel" data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </button>
+
+    </div>
+
+    <!-- Story Cards -->
+    <section class="container py-5">
+
+        <h1 class="text-center mb-5">
+            Our Story Chapters
+        </h1>
+
+        <div class="row g-4">
+
+            <!-- Before We Met -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card story-card shadow h-100">
+
+                    <img src="images/audi 2.jpg" class="card-img-top" alt="Before We Met">
+
+                    <div class="card-body text-center">
+
+                        <h3>Before We Met</h3>
+
+                        <p>
+                            The story before we knew each other.
+                        </p>
+
+                        <a href="before-we-met.html" class="btn btn-primary" link="beforewemet.html">
+                            Read Story
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- After Intro -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card story-card shadow h-100">
+
+                    <img src="images/audi.jpg" class="card-img-top" alt="After Intro">
+
+                    <div class="card-body text-center">
+
+                        <h3>After The Intro</h3>
+
+                        <p>
+                            How our friendship started.
+                        </p>
+
+                        <a href="after-intro.html" class="btn btn-success" link="ourjourney.html">
+                            Read Story
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Our Journey -->
+            <div class="col-lg-4">
+
+                <div class="card story-card shadow h-100">
+
+                    <img src="images/bmw (2).jpg" class="card-img-top" alt="Our Journey">
+
+                    <div class="card-body text-center">
+
+                        <h3>Our Journey</h3>
+
+                        <p>
+                            The beautiful memories together.
+                        </p>
+
+                        <a href="our-journey.html" class="btn btn-danger" link="ourjourney">
+                            Read Story
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-4">
+
+        <h5>OUR STORY</h5>
+
+        <p>
+            Creating memories, sharing experiences,
+            and telling our story together.
+        </p>
+
+        <p>
+            © 2026 All Rights Reserved
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.js"></script>
+
+</body>
+
+</html>
